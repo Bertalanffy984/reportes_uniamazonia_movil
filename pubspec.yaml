@@ -1,0 +1,38 @@
+name: reportando_es_reportando
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.0.0
+  flutter_dotenv: ^6.0.0
+  #formularios
+  flutter_form_builder:
+  # Gráficos y visualizaciones
+  fl_chart: ^0.68.0
+  # Animaciones de carga
+  shimmer: ^3.0.0
+  # Tarjetas expandibles
+  expandable: ^5.0.1
+  image_picker: ^1.0.7
+  flutter_map: ^8.3.0
+  latlong2: ^0.9.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/
